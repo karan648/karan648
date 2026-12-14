@@ -1,0 +1,194 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="title desc">
+  <title id="title">Karan Jadaun</title>
+  <desc id="desc">A Linux terminal running fastfetch. An amber pixel sunset over the mountains, Karan Jadaun in block lettering, and his Omarchy and Hyprland setup.</desc>
+  <style>
+    text {font-family:'DejaVu Sans Mono','Liberation Mono',Consolas,monospace}
+    .cursor {animation:blink 1.25s steps(1) infinite}
+    .spark {animation:glint 5s steps(4) infinite alternate}
+    .s2 {animation-delay:-3s}
+    @keyframes blink {0%,51%,100%{opacity:1}52%,99%{opacity:0}}
+    @keyframes glint {0%,24%,100%{opacity:.4}40%,58%{opacity:1}}
+    @media (prefers-reduced-motion: reduce) {.cursor,.spark{animation:none}}
+  </style>
+  <rect width="900" height="320" rx="12" fill="#20201e"/>
+  <path d="M0 59.5h900" stroke="#434039"/>
+
+  <text x="32" y="38" font-size="21" font-weight="700" fill="#b8bb26">karan@omarchy</text>
+  <text x="198" y="38" font-size="21" font-weight="400" fill="#bdae93">:</text>
+  <text x="211" y="38" font-size="21" font-weight="700" fill="#94b8a6">~/profile</text>
+  <text x="338" y="38" font-size="21" font-weight="400" fill="#fbf1c7">$</text>
+  <text x="364" y="38" font-size="21" font-weight="400" fill="#fbf1c7">fastfetch</text>
+  <rect x="484" y="21" width="11" height="21" fill="#fabd2f" class="cursor"/>
+  <g fill="none" stroke="#d5c4a1" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="788" cy="21" r="2.7"/><circle cx="788" cy="38" r="2.7"/><circle cx="800" cy="23" r="2.7"/>
+    <path d="M788 24V35 M788 34C788 28 800 34 800 26"/>
+  </g>
+  <text x="814" y="36" font-size="19" font-weight="400" fill="#d5c4a1">main</text>
+  <g transform="translate(30 80) scale(4)" shape-rendering="crispEdges">
+    <path fill="#423329" d="M27 1h1v1H27ZM39 1h1v1H39ZM25 2h1v1H25ZM35 2h1v1H35ZM19 3h1v1H19ZM34 3h1v1H34ZM41 3h1v1H41ZM20 4h1v1H20ZM41 4h1v1H41ZM15 6h2v1H15ZM23 6h3v1H23ZM44 6h1v1H44ZM48 6h1v1H48ZM15 7h1v1H15ZM23 7h1v1H23ZM45 7h1v1H45ZM48 7h1v1H48ZM52 7h1v1H52ZM22 8h1v1H22ZM47 8h2v1H47ZM12 11h1v1H12ZM17 11h1v1H17ZM17 12h1v1H17ZM51 12h1v1H51ZM14 13h1v1H14ZM50 14h1v1H50ZM55 14h1v1H55ZM52 18h1v1H52ZM52 19h1v1H52ZM54 19h1v1H54ZM11 22h1v1H11ZM52 22h1v1H52ZM9 23h1v1H9ZM53 23h1v1H53ZM53 24h1v1H53Z"/>
+    <path fill="#f9ca54" d="M30 4h9v1H30ZM28 5h13v1H28ZM26 6h17v1H26ZM24 7h21v1H24ZM23 8h23v1H23ZM22 9h25v1H22Z"/>
+    <path fill="#fabd2f" d="M22 10h22v1H22ZM21 11h9v1H21ZM31 11h17v1H31ZM20 12h9v1H20ZM31 12h18v1H31ZM32 13h17v1H32ZM19 14h9v1H19ZM32 14h18v1H32Z"/>
+    <path fill="#cd7620" d="M44 10h9v1H44Z"/>
+    <path fill="#68442b" d="M19 11h1v1H19ZM19 12h1v1H19ZM18 14h1v1H18ZM18 15h1v1H18ZM16 16h2v1H16ZM15 19h1v1H15ZM18 20h1v1H18ZM51 20h1v1H51ZM17 21h1v1H17ZM16 22h1v1H16ZM18 22h1v1H18ZM51 22h1v1H51ZM16 23h2v1H16ZM19 25h1v1H19ZM19 26h1v1H19Z"/>
+    <path fill="#fce8b5" d="M30 11h1v1H30ZM29 12h2v1H29ZM29 13h2v1H29ZM28 14h3v1H28Z"/>
+    <path fill="#ac6027" d="M10 13h3v1H10Z"/>
+    <path fill="#ec8a26" d="M15 13h14v1H15Z"/>
+    <path fill="#a76535" d="M31 13h1v1H31ZM32 15h1v1H32ZM33 17h1v1H33ZM34 19h1v1H34ZM35 20h1v1H35ZM36 22h1v1H36ZM37 23h1v1H37ZM38 24h1v1H38Z"/>
+    <path fill="#302921" d="M31 14h1v1H31ZM29 15h3v1H29ZM30 16h3v1H30ZM30 17h1v1H30ZM30 18h2v1H30ZM29 19h3v1H29ZM28 20h5v1H28ZM28 21h5v1H28ZM35 21h1v1H35ZM28 22h6v1H28ZM30 23h4v1H30ZM36 23h1v1H36Z"/>
+    <path fill="#fc9a2b" d="M19 15h9v1H19ZM33 15h17v1H33ZM19 16h8v1H19ZM33 16h17v1H33ZM19 17h8v1H19ZM34 17h8v1H34ZM34 18h12v1H34ZM47 18h3v1H47ZM19 19h6v1H19ZM35 19h10v1H35ZM48 19h2v1H48ZM19 20h6v1H19ZM49 20h1v1H49Z"/>
+    <path fill="#f9dda0" d="M28 15h1v1H28ZM27 16h1v1H27ZM27 17h1v1H27Z"/>
+    <path fill="#a25b2a" d="M2 16h3v1H2Z"/>
+    <path fill="#704732" d="M28 16h2v1H28ZM28 17h2v1H28ZM27 18h3v1H27ZM27 19h2v1H27ZM26 20h2v1H26ZM27 22h1v1H27ZM27 23h1v1H27ZM22 26h1v1H22ZM21 27h1v1H21ZM20 28h2v1H20ZM19 29h2v1H19Z"/>
+    <path fill="#dc6924" d="M52 16h4v1H52ZM42 17h14v1H42Z"/>
+    <path fill="#d96a1f" d="M12 17h7v1H12ZM6 18h20v1H6Z"/>
+    <path fill="#63432e" d="M31 17h2v1H31ZM32 18h2v1H32ZM32 19h2v1H32ZM33 20h2v1H33ZM33 21h2v1H33ZM34 22h2v1H34ZM34 23h2v1H34ZM35 24h1v1H35ZM35 25h1v1H35Z"/>
+    <path fill="#e0ae64" d="M26 18h1v1H26ZM25 19h2v1H25ZM25 20h1v1H25ZM24 21h1v1H24ZM24 22h1v1H24ZM23 23h1v1H23ZM22 24h2v1H22ZM21 25h2v1H21ZM20 26h2v1H20ZM19 27h2v1H19ZM18 28h2v1H18ZM17 29h2v1H17ZM16 30h2v1H16Z"/>
+    <path fill="#bc6b37" d="M46 18h1v1H46ZM45 19h3v1H45ZM45 20h1v1H45ZM47 20h1v1H47ZM13 21h1v1H13ZM43 21h1v1H43ZM49 21h1v1H49ZM13 22h2v1H13ZM41 22h3v1H41ZM49 22h2v1H49ZM11 23h1v1H11ZM14 23h2v1H14ZM41 23h2v1H41ZM50 23h2v1H50ZM11 24h1v1H11ZM15 24h1v1H15ZM39 24h1v1H39ZM51 24h1v1H51ZM9 25h1v1H9ZM17 25h1v1H17ZM53 25h1v1H53ZM9 26h1v1H9ZM17 26h2v1H17ZM53 26h1v1H53ZM7 27h1v1H7ZM18 27h1v1H18ZM55 27h1v1H55ZM7 28h1v1H7ZM6 29h1v1H6ZM5 30h2v1H5ZM5 31h1v1H5ZM3 32h1v1H3ZM2 33h2v1H2Z"/>
+    <path fill="#bf5125" d="M36 20h8v1H36Z"/>
+    <path fill="#865137" d="M44 20h1v1H44ZM46 20h1v1H46ZM48 20h1v1H48ZM44 21h5v1H44ZM12 22h1v1H12ZM44 22h5v1H44ZM12 23h2v1H12ZM40 23h1v1H40ZM43 23h4v1H43ZM48 23h2v1H48ZM12 24h3v1H12ZM16 24h1v1H16ZM40 24h6v1H40ZM49 24h2v1H49ZM52 24h1v1H52ZM11 25h6v1H11ZM40 25h5v1H40ZM50 25h3v1H50ZM8 26h1v1H8ZM11 26h6v1H11ZM41 26h3v1H41ZM51 26h2v1H51ZM8 27h2v1H8ZM11 27h7v1H11ZM42 27h1v1H42ZM52 27h2v1H52ZM8 28h2v1H8ZM11 28h7v1H11ZM53 28h1v1H53ZM7 29h2v1H7ZM12 29h5v1H12ZM14 30h2v1H14Z"/>
+    <path fill="#ef7623" d="M19 21h5v1H19ZM36 21h7v1H36ZM19 22h5v1H19ZM37 22h4v1H37ZM19 23h4v1H19ZM38 23h2v1H38ZM19 24h3v1H19ZM20 25h1v1H20Z"/>
+    <path fill="#49352a" d="M25 21h3v1H25ZM25 22h2v1H25ZM24 23h3v1H24ZM24 24h5v1H24ZM23 25h6v1H23ZM23 26h5v1H23ZM22 27h5v1H22ZM22 28h4v1H22ZM21 29h5v1H21ZM15 31h2v1H15ZM14 32h2v1H14ZM13 33h2v1H13ZM12 35h1v1H12Z"/>
+    <path fill="#b2552a" d="M50 21h9v1H50Z"/>
+    <path fill="#151816" d="M10 23h1v1H10ZM10 24h1v1H10ZM54 24h1v1H54ZM10 25h1v1H10ZM54 25h1v1H54ZM10 26h1v1H10ZM54 26h1v1H54ZM10 27h1v1H10ZM54 27h1v1H54ZM10 28h1v1H10ZM54 28h1v1H54ZM9 29h3v1H9ZM54 29h1v1H54ZM57 29h1v1H57ZM4 30h1v1H4ZM9 30h3v1H9ZM53 30h3v1H53ZM57 30h1v1H57ZM4 31h1v1H4ZM9 31h3v1H9ZM46 31h1v1H46ZM53 31h3v1H53ZM57 31h1v1H57ZM4 32h1v1H4ZM9 32h3v1H9ZM46 32h1v1H46ZM53 32h3v1H53ZM57 32h1v1H57ZM4 33h1v1H4ZM8 33h5v1H8ZM46 33h1v1H46ZM53 33h3v1H53ZM57 33h1v1H57ZM4 34h1v1H4ZM8 34h5v1H8ZM17 34h1v1H17ZM42 34h1v1H42ZM46 34h1v1H46ZM52 34h6v1H52ZM4 35h1v1H4ZM9 35h3v1H9ZM17 35h1v1H17ZM42 35h1v1H42ZM46 35h1v1H46ZM52 35h2v1H52ZM55 35h4v1H55ZM3 36h3v1H3ZM9 36h3v1H9ZM17 36h1v1H17ZM42 36h1v1H42ZM46 36h1v1H46ZM53 36h1v1H53ZM55 36h4v1H55ZM3 37h2v1H3ZM8 37h5v1H8ZM17 37h1v1H17ZM42 37h1v1H42ZM45 37h3v1H45ZM53 37h1v1H53ZM55 37h4v1H55ZM3 38h2v1H3ZM8 38h5v1H8ZM17 38h1v1H17ZM20 38h1v1H20ZM42 38h1v1H42ZM45 38h3v1H45ZM51 38h3v1H51ZM55 38h3v1H55ZM4 39h1v1H4ZM10 39h1v1H10ZM17 39h1v1H17ZM20 39h1v1H20ZM42 39h1v1H42ZM45 39h3v1H45ZM57 39h1v1H57ZM4 40h1v1H4ZM10 40h1v1H10ZM16 40h3v1H16ZM20 40h1v1H20ZM42 40h1v1H42ZM45 40h3v1H45ZM17 41h1v1H17ZM20 41h1v1H20ZM42 41h1v1H42ZM46 41h1v1H46ZM17 42h1v1H17ZM20 42h1v1H20ZM46 42h1v1H46ZM20 43h1v1H20Z"/>
+    <path fill="#493629" d="M28 23h2v1H28ZM29 24h2v1H29ZM30 25h2v1H30ZM31 26h2v1H31ZM32 27h2v1H32ZM33 28h2v1H33ZM34 29h2v1H34ZM35 30h2v1H35Z"/>
+    <path fill="#805430" d="M47 23h1v1H47ZM46 24h2v1H46ZM45 25h2v1H45ZM49 25h1v1H49ZM45 26h1v1H45ZM49 26h2v1H49ZM57 26h1v1H57ZM43 27h1v1H43ZM50 27h2v1H50ZM57 27h1v1H57ZM43 28h1v1H43ZM51 28h1v1H51ZM55 28h1v1H55ZM53 29h1v1H53ZM55 29h1v1H55ZM58 29h1v1H58ZM7 30h1v1H7ZM13 30h1v1H13ZM7 31h1v1H7ZM13 31h2v1H13ZM5 32h1v1H5ZM5 33h1v1H5Z"/>
+    <path fill="#9b4923" d="M3 24h7v1H3ZM17 24h1v1H17Z"/>
+    <path fill="#242421" d="M31 24h4v1H31ZM36 24h2v1H36ZM29 25h1v1H29ZM32 25h3v1H32ZM36 25h4v1H36ZM28 26h3v1H28ZM33 26h8v1H33ZM27 27h5v1H27ZM34 27h8v1H34ZM26 28h7v1H26ZM35 28h8v1H35ZM26 29h8v1H26ZM36 29h7v1H36ZM26 30h9v1H26ZM37 30h7v1H37ZM27 31h18v1H27ZM27 32h19v1H27ZM27 33h17v1H27ZM47 33h1v1H47ZM27 34h15v1H27ZM25 35h5v1H25ZM33 35h9v1H33ZM25 36h1v1H25ZM36 36h4v1H36ZM37 37h2v1H37ZM58 46h2v1H58Z"/>
+    <path fill="#49362d" d="M48 24h1v1H48ZM47 25h2v1H47ZM44 26h1v1H44ZM46 26h3v1H46ZM44 27h6v1H44ZM56 27h1v1H56ZM44 28h7v1H44ZM52 28h1v1H52ZM56 28h2v1H56ZM43 29h10v1H43ZM56 29h1v1H56ZM8 30h1v1H8ZM12 30h1v1H12ZM44 30h9v1H44ZM56 30h1v1H56ZM8 31h1v1H8ZM12 31h1v1H12ZM45 31h1v1H45ZM47 31h6v1H47ZM7 32h2v1H7ZM12 32h2v1H12ZM47 32h2v1H47ZM50 32h3v1H50ZM7 33h1v1H7ZM48 33h1v1H48ZM50 33h2v1H50ZM5 34h1v1H5ZM7 34h1v1H7ZM7 35h2v1H7Z"/>
+    <path fill="#2f2923" d="M18 30h8v1H18ZM17 31h10v1H17ZM16 32h11v1H16ZM15 33h12v1H15ZM14 34h3v1H14ZM18 34h9v1H18ZM14 35h3v1H14ZM18 35h7v1H18ZM20 36h5v1H20ZM0 46h3v1H0Z"/>
+    <path fill="#303229" d="M58 30h2v1H58ZM56 31h1v1H56ZM58 31h2v1H58ZM56 32h1v1H56ZM0 33h2v1H0ZM44 33h2v1H44ZM52 33h1v1H52ZM0 34h4v1H0ZM43 34h3v1H43ZM47 34h2v1H47ZM50 34h2v1H50ZM2 35h2v1H2ZM5 35h1v1H5ZM30 35h3v1H30ZM43 35h1v1H43ZM47 35h2v1H47ZM50 35h2v1H50ZM7 36h2v1H7ZM12 36h1v1H12ZM14 36h3v1H14ZM18 36h2v1H18ZM26 36h10v1H26ZM40 36h2v1H40ZM14 37h3v1H14ZM18 37h12v1H18ZM33 37h4v1H33ZM39 37h3v1H39ZM21 38h5v1H21ZM36 38h4v1H36Z"/>
+    <path fill="#101211" d="M6 31h1v1H6ZM6 32h1v1H6ZM49 32h1v1H49ZM6 33h1v1H6ZM49 33h1v1H49ZM6 34h1v1H6ZM13 34h1v1H13ZM49 34h1v1H49ZM6 35h1v1H6ZM13 35h1v1H13ZM49 35h1v1H49ZM54 35h1v1H54ZM6 36h1v1H6ZM13 36h1v1H13ZM49 36h1v1H49ZM54 36h1v1H54ZM5 37h3v1H5ZM13 37h1v1H13ZM49 37h1v1H49ZM54 37h1v1H54ZM5 38h3v1H5ZM13 38h1v1H13ZM19 38h1v1H19ZM48 38h3v1H48ZM54 38h1v1H54ZM5 39h3v1H5ZM13 39h1v1H13ZM19 39h1v1H19ZM48 39h3v1H48ZM54 39h1v1H54ZM5 40h3v1H5ZM12 40h3v1H12ZM19 40h1v1H19ZM48 40h3v1H48ZM54 40h1v1H54ZM4 41h5v1H4ZM12 41h3v1H12ZM19 41h1v1H19ZM39 41h1v1H39ZM48 41h3v1H48ZM53 41h3v1H53ZM6 42h1v1H6ZM12 42h3v1H12ZM19 42h1v1H19ZM22 42h1v1H22ZM39 42h1v1H39ZM47 42h5v1H47ZM54 42h1v1H54ZM6 43h1v1H6ZM12 43h3v1H12ZM19 43h1v1H19ZM22 43h1v1H22ZM39 43h1v1H39ZM49 43h1v1H49ZM54 43h1v1H54ZM13 44h1v1H13ZM19 44h1v1H19ZM22 44h1v1H22ZM39 44h1v1H39ZM49 44h1v1H49ZM13 45h1v1H13ZM22 45h1v1H22ZM39 45h1v1H39ZM22 46h1v1H22ZM39 46h1v1H39ZM39 47h1v1H39ZM39 48h1v1H39Z"/>
+    <path fill="#171b18" d="M58 32h2v1H58ZM56 33h1v1H56ZM58 33h2v1H58ZM58 34h2v1H58ZM0 35h2v1H0ZM44 35h2v1H44ZM59 35h1v1H59ZM0 36h3v1H0ZM43 36h3v1H43ZM47 36h2v1H47ZM50 36h3v1H50ZM59 36h1v1H59ZM0 37h1v1H0ZM2 37h1v1H2ZM30 37h3v1H30ZM43 37h2v1H43ZM48 37h1v1H48ZM50 37h3v1H50ZM59 37h1v1H59ZM0 38h1v1H0ZM14 38h3v1H14ZM18 38h1v1H18ZM26 38h10v1H26ZM40 38h2v1H40ZM43 38h2v1H43ZM59 38h1v1H59ZM0 39h1v1H0ZM8 39h2v1H8ZM11 39h2v1H11ZM59 39h1v1H59ZM0 40h1v1H0ZM59 40h1v1H59ZM0 41h1v1H0ZM59 41h1v1H59ZM0 42h1v1H0ZM59 42h1v1H59ZM0 43h1v1H0ZM42 43h1v1H42ZM59 43h1v1H59ZM0 44h1v1H0ZM59 44h1v1H59ZM0 45h2v1H0ZM59 45h1v1H59Z"/>
+    <path fill="#141614" d="M1 37h1v1H1ZM1 38h2v1H1ZM58 38h1v1H58ZM1 39h3v1H1ZM51 39h3v1H51ZM55 39h2v1H55ZM58 39h1v1H58ZM1 40h3v1H1ZM8 40h2v1H8ZM11 40h1v1H11ZM51 40h3v1H51ZM55 40h4v1H55ZM1 41h3v1H1ZM9 41h3v1H9ZM15 41h2v1H15ZM18 41h1v1H18ZM47 41h1v1H47ZM51 41h2v1H51ZM56 41h3v1H56ZM1 42h5v1H1ZM7 42h5v1H7ZM15 42h2v1H15ZM18 42h1v1H18ZM44 42h2v1H44ZM52 42h2v1H52ZM55 42h4v1H55ZM1 43h5v1H1ZM7 43h5v1H7ZM15 43h4v1H15ZM21 43h1v1H21ZM43 43h6v1H43ZM50 43h4v1H50ZM55 43h4v1H55ZM1 44h12v1H1ZM14 44h5v1H14ZM20 44h2v1H20ZM23 44h2v1H23ZM40 44h9v1H40ZM50 44h9v1H50ZM2 45h11v1H2ZM14 45h8v1H14ZM23 45h3v1H23ZM40 45h19v1H40ZM3 46h19v1H3ZM23 46h4v1H23ZM36 46h3v1H36ZM40 46h18v1H40ZM4 47h24v1H4ZM35 47h4v1H35ZM40 47h17v1H40ZM5 48h24v1H5ZM35 48h4v1H35ZM40 48h16v1H40ZM6 49h24v1H6ZM34 49h21v1H34ZM8 50h23v1H8ZM33 50h20v1H33ZM9 51h23v1H9ZM33 51h19v1H33Z"/>
+    <path fill="#66442d" d="M14 39h1v1H14ZM18 39h1v1H18ZM21 39h4v1H21ZM27 39h2v1H27ZM31 39h1v1H31ZM37 39h2v1H37ZM40 39h2v1H40ZM43 39h2v1H43ZM21 41h6v1H21ZM28 41h1v1H28ZM33 41h1v1H33ZM37 41h2v1H37ZM40 41h2v1H40ZM43 41h3v1H43ZM23 43h3v1H23ZM27 43h1v1H27ZM31 43h1v1H31ZM35 43h1v1H35ZM38 43h1v1H38ZM40 43h1v1H40ZM26 45h3v1H26ZM35 45h2v1H35ZM38 45h1v1H38ZM28 47h2v1H28ZM33 49h1v1H33Z"/>
+    <path fill="#3b3327" d="M15 39h2v1H15ZM25 39h2v1H25ZM39 39h1v1H39ZM21 40h1v1H21ZM25 40h2v1H25ZM38 40h1v1H38ZM27 41h1v1H27ZM21 42h1v1H21ZM26 42h1v1H26ZM40 42h3v1H40ZM26 43h1v1H26ZM32 43h1v1H32ZM37 43h1v1H37ZM41 43h1v1H41ZM26 44h2v1H26ZM29 45h1v1H29ZM37 45h1v1H37ZM29 46h1v1H29ZM32 49h1v1H32ZM32 51h1v1H32Z"/>
+    <path fill="#ffc551" d="M29 39h2v1H29ZM32 39h5v1H32ZM29 41h4v1H29ZM34 41h3v1H34ZM28 43h3v1H28ZM33 43h2v1H33ZM36 43h1v1H36ZM30 45h5v1H30ZM30 47h5v1H30ZM30 49h2v1H30Z"/>
+    <path fill="#986031" d="M15 40h1v1H15ZM22 40h3v1H22ZM27 40h1v1H27ZM34 40h1v1H34ZM37 40h1v1H37ZM39 40h3v1H39ZM43 40h2v1H43ZM23 42h3v1H23ZM27 42h1v1H27ZM29 42h1v1H29ZM32 42h1v1H32ZM35 42h1v1H35ZM37 42h2v1H37ZM43 42h1v1H43ZM25 44h1v1H25ZM28 44h1v1H28ZM32 44h3v1H32ZM37 44h2v1H37ZM27 46h2v1H27ZM31 46h1v1H31ZM35 46h1v1H35ZM29 48h3v1H29ZM34 48h1v1H34ZM31 50h1v1H31Z"/>
+    <path fill="#f79023" d="M28 40h6v1H28ZM35 40h2v1H35ZM28 42h1v1H28ZM30 42h2v1H30ZM33 42h2v1H33ZM36 42h1v1H36ZM29 44h3v1H29ZM35 44h2v1H35ZM30 46h1v1H30ZM32 46h3v1H32ZM32 48h2v1H32ZM32 50h1v1H32Z"/>
+  </g>
+  <path class="spark" stroke="#fbe0a0" stroke-width="2" d="M61 115h10M66 110v10"/>
+  <path class="spark s2" stroke="#fbe0a0" stroke-width="2" d="M95 97h6M98 94v6"/>
+  <path class="spark" stroke="#fbe0a0" stroke-width="2" d="M45 145h4M47 143v4"/>
+  <path class="spark s2" stroke="#fbe0a0" stroke-width="2" d="M228 106h8M232 102v8"/>
+  <path class="spark" stroke="#fbe0a0" stroke-width="2" d="M248 131h4M250 129v4"/>
+  <path class="spark s2" stroke="#fbe0a0" stroke-width="2" d="M77 154h4M79 152v4"/>
+  <path class="spark" stroke="#fbe0a0" stroke-width="2" d="M106 111h2M107 110v2"/>
+  <defs><path id="hash" fill-rule="evenodd" d="M1.75 0H3.5L3.2 1.75H4.8L5.1 0H6.85L6.55 1.75H7.8V3.45H6.25L6.05 4.8H7.55V6.5H5.75L5.5 8H3.8L4.05 6.5H2.45L2.2 8H.45L.7 6.5H0V4.8H1L1.2 3.45H0V1.75H1.5ZM2.95 3.45L2.7 4.8H4.3L4.55 3.45Z"/></defs>
+  <g transform="translate(297.00 91)" fill="#fbf1c7">
+    <use xlink:href="#hash" x="0.00" y="0"/><use xlink:href="#hash" x="33.92" y="0"/>
+    <use xlink:href="#hash" x="0.00" y="9"/><use xlink:href="#hash" x="25.44" y="9"/>
+    <use xlink:href="#hash" x="0.00" y="18"/><use xlink:href="#hash" x="16.96" y="18"/>
+    <use xlink:href="#hash" x="0.00" y="27"/><use xlink:href="#hash" x="8.48" y="27"/>
+    <use xlink:href="#hash" x="0.00" y="36"/><use xlink:href="#hash" x="16.96" y="36"/>
+    <use xlink:href="#hash" x="0.00" y="45"/><use xlink:href="#hash" x="25.44" y="45"/>
+    <use xlink:href="#hash" x="0.00" y="54"/><use xlink:href="#hash" x="33.92" y="54"/>
+  </g>
+  <g transform="translate(347.88 91)" fill="#fbf1c7">
+    <use xlink:href="#hash" x="8.48" y="0"/><use xlink:href="#hash" x="16.96" y="0"/><use xlink:href="#hash" x="25.44" y="0"/>
+    <use xlink:href="#hash" x="0.00" y="9"/><use xlink:href="#hash" x="33.92" y="9"/>
+    <use xlink:href="#hash" x="0.00" y="18"/><use xlink:href="#hash" x="33.92" y="18"/>
+    <use xlink:href="#hash" x="0.00" y="27"/><use xlink:href="#hash" x="8.48" y="27"/><use xlink:href="#hash" x="16.96" y="27"/><use xlink:href="#hash" x="25.44" y="27"/><use xlink:href="#hash" x="33.92" y="27"/>
+    <use xlink:href="#hash" x="0.00" y="36"/><use xlink:href="#hash" x="33.92" y="36"/>
+    <use xlink:href="#hash" x="0.00" y="45"/><use xlink:href="#hash" x="33.92" y="45"/>
+    <use xlink:href="#hash" x="0.00" y="54"/><use xlink:href="#hash" x="33.92" y="54"/>
+  </g>
+  <g transform="translate(398.76 91)" fill="#fbf1c7">
+    <use xlink:href="#hash" x="0.00" y="0"/><use xlink:href="#hash" x="8.48" y="0"/><use xlink:href="#hash" x="16.96" y="0"/><use xlink:href="#hash" x="25.44" y="0"/>
+    <use xlink:href="#hash" x="0.00" y="9"/><use xlink:href="#hash" x="33.92" y="9"/>
+    <use xlink:href="#hash" x="0.00" y="18"/><use xlink:href="#hash" x="33.92" y="18"/>
+    <use xlink:href="#hash" x="0.00" y="27"/><use xlink:href="#hash" x="8.48" y="27"/><use xlink:href="#hash" x="16.96" y="27"/><use xlink:href="#hash" x="25.44" y="27"/>
+    <use xlink:href="#hash" x="0.00" y="36"/><use xlink:href="#hash" x="16.96" y="36"/>
+    <use xlink:href="#hash" x="0.00" y="45"/><use xlink:href="#hash" x="25.44" y="45"/>
+    <use xlink:href="#hash" x="0.00" y="54"/><use xlink:href="#hash" x="33.92" y="54"/>
+  </g>
+  <g transform="translate(449.64 91)" fill="#fbf1c7">
+    <use xlink:href="#hash" x="8.48" y="0"/><use xlink:href="#hash" x="16.96" y="0"/><use xlink:href="#hash" x="25.44" y="0"/>
+    <use xlink:href="#hash" x="0.00" y="9"/><use xlink:href="#hash" x="33.92" y="9"/>
+    <use xlink:href="#hash" x="0.00" y="18"/><use xlink:href="#hash" x="33.92" y="18"/>
+    <use xlink:href="#hash" x="0.00" y="27"/><use xlink:href="#hash" x="8.48" y="27"/><use xlink:href="#hash" x="16.96" y="27"/><use xlink:href="#hash" x="25.44" y="27"/><use xlink:href="#hash" x="33.92" y="27"/>
+    <use xlink:href="#hash" x="0.00" y="36"/><use xlink:href="#hash" x="33.92" y="36"/>
+    <use xlink:href="#hash" x="0.00" y="45"/><use xlink:href="#hash" x="33.92" y="45"/>
+    <use xlink:href="#hash" x="0.00" y="54"/><use xlink:href="#hash" x="33.92" y="54"/>
+  </g>
+  <g transform="translate(500.52 91)" fill="#fbf1c7">
+    <use xlink:href="#hash" x="0.00" y="0"/><use xlink:href="#hash" x="33.92" y="0"/>
+    <use xlink:href="#hash" x="0.00" y="9"/><use xlink:href="#hash" x="8.48" y="9"/><use xlink:href="#hash" x="33.92" y="9"/>
+    <use xlink:href="#hash" x="0.00" y="18"/><use xlink:href="#hash" x="8.48" y="18"/><use xlink:href="#hash" x="33.92" y="18"/>
+    <use xlink:href="#hash" x="0.00" y="27"/><use xlink:href="#hash" x="16.96" y="27"/><use xlink:href="#hash" x="33.92" y="27"/>
+    <use xlink:href="#hash" x="0.00" y="36"/><use xlink:href="#hash" x="25.44" y="36"/><use xlink:href="#hash" x="33.92" y="36"/>
+    <use xlink:href="#hash" x="0.00" y="45"/><use xlink:href="#hash" x="25.44" y="45"/><use xlink:href="#hash" x="33.92" y="45"/>
+    <use xlink:href="#hash" x="0.00" y="54"/><use xlink:href="#hash" x="33.92" y="54"/>
+  </g>
+  <g transform="translate(568.36 91)" fill="#fabd2f">
+    <use xlink:href="#hash" x="0.00" y="0"/><use xlink:href="#hash" x="8.48" y="0"/><use xlink:href="#hash" x="16.96" y="0"/><use xlink:href="#hash" x="25.44" y="0"/><use xlink:href="#hash" x="33.92" y="0"/>
+    <use xlink:href="#hash" x="25.44" y="9"/>
+    <use xlink:href="#hash" x="25.44" y="18"/>
+    <use xlink:href="#hash" x="25.44" y="27"/>
+    <use xlink:href="#hash" x="25.44" y="36"/>
+    <use xlink:href="#hash" x="0.00" y="45"/><use xlink:href="#hash" x="25.44" y="45"/>
+    <use xlink:href="#hash" x="8.48" y="54"/><use xlink:href="#hash" x="16.96" y="54"/>
+  </g>
+  <g transform="translate(619.24 91)" fill="#fabd2f">
+    <use xlink:href="#hash" x="8.48" y="0"/><use xlink:href="#hash" x="16.96" y="0"/><use xlink:href="#hash" x="25.44" y="0"/>
+    <use xlink:href="#hash" x="0.00" y="9"/><use xlink:href="#hash" x="33.92" y="9"/>
+    <use xlink:href="#hash" x="0.00" y="18"/><use xlink:href="#hash" x="33.92" y="18"/>
+    <use xlink:href="#hash" x="0.00" y="27"/><use xlink:href="#hash" x="8.48" y="27"/><use xlink:href="#hash" x="16.96" y="27"/><use xlink:href="#hash" x="25.44" y="27"/><use xlink:href="#hash" x="33.92" y="27"/>
+    <use xlink:href="#hash" x="0.00" y="36"/><use xlink:href="#hash" x="33.92" y="36"/>
+    <use xlink:href="#hash" x="0.00" y="45"/><use xlink:href="#hash" x="33.92" y="45"/>
+    <use xlink:href="#hash" x="0.00" y="54"/><use xlink:href="#hash" x="33.92" y="54"/>
+  </g>
+  <g transform="translate(670.12 91)" fill="#fabd2f">
+    <use xlink:href="#hash" x="0.00" y="0"/><use xlink:href="#hash" x="8.48" y="0"/><use xlink:href="#hash" x="16.96" y="0"/><use xlink:href="#hash" x="25.44" y="0"/>
+    <use xlink:href="#hash" x="0.00" y="9"/><use xlink:href="#hash" x="33.92" y="9"/>
+    <use xlink:href="#hash" x="0.00" y="18"/><use xlink:href="#hash" x="33.92" y="18"/>
+    <use xlink:href="#hash" x="0.00" y="27"/><use xlink:href="#hash" x="33.92" y="27"/>
+    <use xlink:href="#hash" x="0.00" y="36"/><use xlink:href="#hash" x="33.92" y="36"/>
+    <use xlink:href="#hash" x="0.00" y="45"/><use xlink:href="#hash" x="33.92" y="45"/>
+    <use xlink:href="#hash" x="0.00" y="54"/><use xlink:href="#hash" x="8.48" y="54"/><use xlink:href="#hash" x="16.96" y="54"/><use xlink:href="#hash" x="25.44" y="54"/>
+  </g>
+  <g transform="translate(721.00 91)" fill="#fabd2f">
+    <use xlink:href="#hash" x="8.48" y="0"/><use xlink:href="#hash" x="16.96" y="0"/><use xlink:href="#hash" x="25.44" y="0"/>
+    <use xlink:href="#hash" x="0.00" y="9"/><use xlink:href="#hash" x="33.92" y="9"/>
+    <use xlink:href="#hash" x="0.00" y="18"/><use xlink:href="#hash" x="33.92" y="18"/>
+    <use xlink:href="#hash" x="0.00" y="27"/><use xlink:href="#hash" x="8.48" y="27"/><use xlink:href="#hash" x="16.96" y="27"/><use xlink:href="#hash" x="25.44" y="27"/><use xlink:href="#hash" x="33.92" y="27"/>
+    <use xlink:href="#hash" x="0.00" y="36"/><use xlink:href="#hash" x="33.92" y="36"/>
+    <use xlink:href="#hash" x="0.00" y="45"/><use xlink:href="#hash" x="33.92" y="45"/>
+    <use xlink:href="#hash" x="0.00" y="54"/><use xlink:href="#hash" x="33.92" y="54"/>
+  </g>
+  <g transform="translate(771.88 91)" fill="#fabd2f">
+    <use xlink:href="#hash" x="0.00" y="0"/><use xlink:href="#hash" x="33.92" y="0"/>
+    <use xlink:href="#hash" x="0.00" y="9"/><use xlink:href="#hash" x="33.92" y="9"/>
+    <use xlink:href="#hash" x="0.00" y="18"/><use xlink:href="#hash" x="33.92" y="18"/>
+    <use xlink:href="#hash" x="0.00" y="27"/><use xlink:href="#hash" x="33.92" y="27"/>
+    <use xlink:href="#hash" x="0.00" y="36"/><use xlink:href="#hash" x="33.92" y="36"/>
+    <use xlink:href="#hash" x="0.00" y="45"/><use xlink:href="#hash" x="33.92" y="45"/>
+    <use xlink:href="#hash" x="8.48" y="54"/><use xlink:href="#hash" x="16.96" y="54"/><use xlink:href="#hash" x="25.44" y="54"/>
+  </g>
+  <g transform="translate(822.76 91)" fill="#fabd2f">
+    <use xlink:href="#hash" x="0.00" y="0"/><use xlink:href="#hash" x="33.92" y="0"/>
+    <use xlink:href="#hash" x="0.00" y="9"/><use xlink:href="#hash" x="8.48" y="9"/><use xlink:href="#hash" x="33.92" y="9"/>
+    <use xlink:href="#hash" x="0.00" y="18"/><use xlink:href="#hash" x="8.48" y="18"/><use xlink:href="#hash" x="33.92" y="18"/>
+    <use xlink:href="#hash" x="0.00" y="27"/><use xlink:href="#hash" x="16.96" y="27"/><use xlink:href="#hash" x="33.92" y="27"/>
+    <use xlink:href="#hash" x="0.00" y="36"/><use xlink:href="#hash" x="25.44" y="36"/><use xlink:href="#hash" x="33.92" y="36"/>
+    <use xlink:href="#hash" x="0.00" y="45"/><use xlink:href="#hash" x="25.44" y="45"/><use xlink:href="#hash" x="33.92" y="45"/>
+    <use xlink:href="#hash" x="0.00" y="54"/><use xlink:href="#hash" x="33.92" y="54"/>
+  </g>
+  <text x="297" y="193" font-size="22" font-weight="700" fill="#fe8019">role</text>
+  <text x="395" y="193" font-size="22" font-weight="400" fill="#ae9b7a">·</text>
+  <text x="425" y="193" font-size="22" font-weight="400" fill="#fbf1c7">Full-stack developer</text>
+  <text x="297" y="224" font-size="22" font-weight="700" fill="#b8bb26">system</text>
+  <text x="395" y="224" font-size="22" font-weight="400" fill="#ae9b7a">·</text>
+  <text x="425" y="224" font-size="22" font-weight="400" fill="#fbf1c7">Arch Linux / Omarchy</text>
+  <text x="297" y="255" font-size="22" font-weight="700" fill="#a7bdba">wm</text>
+  <text x="395" y="255" font-size="22" font-weight="400" fill="#ae9b7a">·</text>
+  <text x="425" y="255" font-size="22" font-weight="400" fill="#fbf1c7">Hyprland</text>
+  <rect x="298" y="276" width="34" height="13" fill="#665c54" />
+  <rect x="334" y="276" width="34" height="13" fill="#fb4934" />
+  <rect x="370" y="276" width="34" height="13" fill="#fe8019" />
+  <rect x="406" y="276" width="34" height="13" fill="#fabd2f" />
+  <rect x="442" y="276" width="34" height="13" fill="#b8bb26" />
+  <rect x="478" y="276" width="34" height="13" fill="#8ec07c" />
+  <rect x="514" y="276" width="34" height="13" fill="#83a598" />
+  <rect x="550" y="276" width="34" height="13" fill="#d3869b" />
+  <rect x="586" y="276" width="34" height="13" fill="#ebdbb2" />
+</svg>
